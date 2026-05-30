@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local credentials and environment
+snowflake_creds.txt
+snowflake_creds*.txt
+.env
+.env.*
+*.pem
+*.key
+
+# Generated exports and local data
+outputs/*
+!outputs/.gitkeep
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+
+# Streamlit/runtime logs and process markers
+.streamlit-dashboard.*
+*.log
+*.pid
+*.port
+
+# Editor/OS
+.DS_Store
+.idea/
+.vscode/

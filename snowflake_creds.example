@@ -1,0 +1,6 @@
+# Copy this file to snowflake_creds.txt and fill in local credentials.
+# snowflake_creds.txt is ignored by Git.
+ACCOUNT=your_snowflake_account
+USER=your_snowflake_user
+PASSWORD=your_snowflake_password
+WAREHOUSE=your_snowflake_warehouse
